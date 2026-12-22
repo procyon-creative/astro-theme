@@ -12,13 +12,6 @@ The PBT board uses the Software Simplified Workflow: **Backlog → In Progress �
 
 To add a QA column later: open the PBT board → **⋯ → Board settings → Columns → + Add column**, name it `QA`. Then add a `jira-transition-qa` job to `.github/workflows/jira.yml` mirroring the `jira-transition-done` job, with `TARGET_COLUMN=QA`.
 
-## MCP Server
-
-- **Server:** `procyon_atlassian` (SSE) — registered in `.mcp.json`
-- **URL:** https://mcp.atlassian.com/v1/sse
-- Tools available as `mcp__procyon_atlassian__*` once Claude Code re-loads the project.
-- **Note:** Atlassian's HTTP+SSE transport is being deprecated 2026-06-30. The replacement endpoint is `https://mcp.atlassian.com/v1/mcp` (Streamable HTTP). Update before that date.
-
 ## Auth
 
 - **Email:** set as the `JIRA_EMAIL` repo secret.
